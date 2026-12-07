@@ -783,3 +783,16 @@ select:focus, input:focus { outline: 3px solid var(--brand); outline-offset: 0; 
   0%, 30% { box-shadow: 0 0 0 4px var(--marker); }
   100% { box-shadow: 0 0 0 4px transparent; }
 }
+
+/* Search-accessible help, present in the HTML without JavaScript. */
+.seo-content { margin-block: 1rem; }
+.seo-content ul, .seo-content ol { padding-inline-start: 1.5rem; }
+.seo-content li + li { margin-block-start: 0.4rem; }
+.seo-content a, .seo-guide-nav a { text-decoration: underline; text-underline-offset: 0.15em; }
+.seo-guide { max-width: 52rem; margin-inline: auto; padding-inline: 1rem; }
+.seo-guide-nav { margin-block: 1.2rem; }
+.seo-guide header { margin-block: 2rem 1rem; }
+.seo-guide h1 { font-size: clamp(1.65rem, 4.5vw, 2.4rem); line-height: 1.35; }
+.seo-guide .card { padding: 1.2rem; }
+.seo-guide .seo-cta { display: inline-block; margin-block: 0.4rem; }
+.seo-example { font-variant-numeric: tabular-nums; }
