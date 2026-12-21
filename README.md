@@ -7,9 +7,9 @@ English | [日本語](README.ja.md)
 **Pick a food, enter the grams. That's it.**<br>
 See today's calories and PFC (protein, fat, carbs) at a glance.
 
-[**▶ Use it now (free, no sign-up)**](https://nebourocket.github.io/pfc-calculator/)
+[**▶ Use it now (free, no sign-up)**](https://nebourocket.is-a.dev/pfc-calculator/)
 
-https://nebourocket.github.io/pfc-calculator/
+https://nebourocket.is-a.dev/pfc-calculator/
 
 ![Free](https://img.shields.io/badge/core%20features-free-5a7d4a)
 ![No sign-up](https://img.shields.io/badge/account-not%20needed-5a7d4a)
@@ -35,7 +35,7 @@ Whether you are cutting, maintaining or bulking, just open the page and use it.
 - **Light and fast** — just HTML, CSS and JavaScript. No external libraries, ads or analytics tags.
 - **Easy to read** — it looks like a meal notebook written in navy ink on graph paper. Today's total is drawn as a "plate": the outer ring shows calories toward your target, and the inner part shows the energy ratio of protein (red), fat (blue) and carbs (yellow). Next to it is a "Nutrition Facts" panel shaped like the one on food packaging. A 1-month (30-day) chart uses the same colors for the breakdown. On phones there are tabs at the bottom, on desktops a two-column layout, and dark mode is supported.
 - **Weight and workouts, free** — log daily weight (7-day average, weekly change, 30-day chart) and workouts (exercise, weight, reps, sets, with a comparison to last time and a notice when you set a new estimated 1RM personal best).
-- **Find an exercise and log it in one tap** — "Find an exercise" in the workout section opens [Exercise Search](https://nebourocket.github.io/exercise-search/) (870+ exercises, searchable in Japanese too). Press "Log in PFC Calculator" on an exercise and you return to this app with the exercise name and muscle group filled in (`?exercise=…&muscle=…`; the values are removed from the URL immediately).
+- **Find an exercise and log it in one tap** — "Find an exercise" in the workout section opens [Exercise Search](https://nebourocket.is-a.dev/exercise-search/) (870+ exercises, searchable in Japanese too). Press "Log in PFC Calculator" on an exercise and you return to this app with the exercise name and muscle group filled in (`?exercise=…&muscle=…`; the values are removed from the URL immediately).
 - **Makes you want to keep going** — "Today's stamps" on the Today screen puts a red circle on what you have done (meals, calories within ±10%, protein at 90%, weight, workout) and shows the next step in one line (for example, "19 g more protein (about 80 g of chicken breast)"). The first time you hit your goal each day, a "well done" stamp is pressed, and the app also announces your meal-logging streak and new personal bests. The "Weekly review" on the Records tab shows the last 7 days as a stamp card (◎ = within target, ○ = logged) and compares days logged, days within target, and average calories and protein with the week before.
 - **Fast input** — add "recently eaten" foods in one tap. If you ate the same things as the day before, one button adds them all.
 - **日本語 / English / 中文** — switch with the button at the top right (it starts with your browser's language). 106 common foods can also be searched by their English and Chinese names.
@@ -211,4 +211,4 @@ What each file does:
 
 **Nebou Rocket** (寝坊ロケット, nebourocket) — I write behind-the-scenes development stories and usage tips on [note](https://note.com/nebourocket).
 
-- Disclosure under Japan's Specified Commercial Transactions Act: [legal.html](https://nebourocket.github.io/pfc-calculator/legal.html)
+- Disclosure under Japan's Specified Commercial Transactions Act: [legal.html](https://nebourocket.is-a.dev/pfc-calculator/legal.html)

@@ -14,14 +14,14 @@ PFCかんたん計算ツールを、サーバー代ゼロで公開・運用す�
 ## 1. Stripe の準備
 
 1. [Stripe](https://dashboard.stripe.com/register) でアカウントを作り、本人確認と入金口座の登録をすませる。
-2. 「設定 → ビジネス → 公開情報」で、表示名を「寝坊ロケット」などにする（カード明細に出る名前です）。特定商取引法に基づく表記の URL として `https://nebourocket.github.io/pfc-calculator/legal.html` を登録する。
+2. 「設定 → ビジネス → 公開情報」で、表示名を「寝坊ロケット」などにする（カード明細に出る名前です）。特定商取引法に基づく表記の URL として `https://nebourocket.is-a.dev/pfc-calculator/legal.html` を登録する。
 3. **商品を作る**：「商品カタログ → 商品を追加」で、名前「PFCかんたん計算ツール Pro（買い切り）」、価格 500円、**1回限り**（継続ではない）。
 4. **Payment Link を作る**：その商品から「支払いリンクを作成」。
    - 支払い方法：**カードのみ**（コンビニ・銀行振込など後払いの方法は、戻ってきた時点で未払いのため外す）
    - 数量の変更：**許可しない**
    - プロモーションコード：**許可しない**（金額が500円でないとキーは発行されません）
    - 支払い後の動作：「確認ページを表示しない → 顧客をウェブサイトにリダイレクト」にして、次の URL を入れる
-     `https://nebourocket.github.io/pfc-calculator/?session_id={CHECKOUT_SESSION_ID}`
+     `https://nebourocket.is-a.dev/pfc-calculator/?session_id={CHECKOUT_SESSION_ID}`
      （`{CHECKOUT_SESSION_ID}` はこのまま書きます。Stripe が本物の番号に置き換えます）
 5. できた Payment Link の URL（`https://buy.stripe.com/...`）と ID（`plink_...`）を控える。
 6. **制限付きキーを作る**：「開発者 → API キー → 制限付きのキーを作成」。権限は **Checkout Sessions を「読み取り」だけ**、ほかはすべて「なし」。できたキー（`rk_live_...`）は、この後すぐ Cloudflare に登録し、ほかの場所には保存しない。

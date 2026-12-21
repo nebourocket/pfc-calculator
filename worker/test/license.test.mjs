@@ -13,7 +13,7 @@ const pair = await crypto.subtle.generateKey(
   { name: "ECDSA", namedCurve: "P-256" }, true, ["sign", "verify"]);
 const privJwk = JSON.stringify(await crypto.subtle.exportKey("jwk", pair.privateKey));
 
-const ORIGIN = "https://nebourocket.github.io";
+const ORIGIN = "https://nebourocket.is-a.dev";
 const env = {
   STRIPE_SECRET_KEY: "rk_test_dummy",
   LICENSE_PRIVATE_JWK: privJwk,

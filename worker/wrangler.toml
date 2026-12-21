@@ -7,7 +7,7 @@ compatibility_date = "2025-01-01"
 workers_dev = true
 
 [vars]
-ALLOWED_ORIGIN = "https://nebourocket.github.io"
+ALLOWED_ORIGIN = "https://nebourocket.is-a.dev,https://nebourocket.github.io"
 PRICE_JPY = "500"
 # Payment Link の ID (plink_...)。このリンク経由の支払いだけを認めます。空のあいだはキーを発行しません。
 PAYMENT_LINK_ID = "plink_1Ua96K40tHwHurdh6BhfYPsG"

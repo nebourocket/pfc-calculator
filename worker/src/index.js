@@ -11,7 +11,7 @@
 // 必要な設定 (wrangler.toml と wrangler secret):
 //   STRIPE_SECRET_KEY   … 制限付きキー (Checkout Sessions の読み取りのみ) を推奨
 //   LICENSE_PRIVATE_JWK … ライセンス署名用の秘密鍵 (scripts/gen-keys.mjs で作成)
-//   ALLOWED_ORIGIN      … アプリの公開元 (例: https://nebourocket.github.io)
+//   ALLOWED_ORIGIN      … アプリの公開元 (例: https://nebourocket.is-a.dev。カンマ区切りで複数指定可)
 //   PRICE_JPY           … 価格 (円)。支払額がこれと一致したときだけ発行します
 //   PAYMENT_LINK_ID     … plink_... 。この Payment Link 経由の支払いだけを認めます (空なら発行しません)
 
@@ -67,7 +67,7 @@ function corsHeaders(env, request) {
     "Content-Security-Policy": "default-src 'none'; frame-ancestors 'none'",
     "Vary": "Origin",
   };
-  if (origin && origin === env.ALLOWED_ORIGIN) {
+  if (origin && (env.ALLOWED_ORIGIN || "").split(",").map((s) => s.trim()).includes(origin)) {
     headers["Access-Control-Allow-Origin"] = origin;
     headers["Access-Control-Allow-Methods"] = "GET, OPTIONS";
     headers["Access-Control-Max-Age"] = "86400";
